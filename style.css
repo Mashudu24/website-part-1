@@ -1,0 +1,70 @@
+h1,h2.ul,{
+    color: #8d4f3a;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+body,p{
+    color: #8d4f3a ;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+a{
+    text-decoration: none;
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding: 5px;
+    display: inline;
+    
+}
+
+a:hover{
+    background-color:#8d4f3a;
+    color: #eaded4;
+}
+
+
+button{
+    background-color: #eaded4;
+    color: #8d4f3a;
+    border-radius: 5px;
+    padding: 10px 20px;
+    text-decoration: none;
+    display: inline;
+    border-color: #eaded4;
+}
+
+button:hover{
+    background-color: #8d4f3a;
+    border-color: #8d4f3a;
+    color: #eaded4;
+}
+element , button{
+    cursor: pointer;
+}
+
+header,nav ,ul{
+    background-color: #eaded4;
+    color: #eaded4;
+    
+    width: 100;
+}
+
+body,ul{
+    margin: 0;
+    padding: 0;
+}
+
+nav ,ul{
+    display: flex;
+    margin: right 100px; ;
+    justify-content: flex-start;
+}
+body{
+    background-image: url(images/20250926_134634354_iOS.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: scroll;
+    background-size: cover;
+
+}
+/* MEDIA QUERIES FT BREAKPOINTS */
+
+@media(max-width:750px)
